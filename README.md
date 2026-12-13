@@ -92,3 +92,19 @@ docker compose --profile apps up -d --build
 ## Database per service
 Un solo servidor MongoDB con **una base de datos por microservicio** (`customer_db`, `account_db`, `credit_db`, `auth_db`, `debitcard_db`, `yanki_db`).
 Cada servicio solo conoce su propia URI: ningún servicio lee la base de otro. Lo que necesita de otro servicio lo pide por REST (Parte I/II) o lo recibe por eventos de Kafka (Parte III).
+
+## Repositorios
+| Servicio | Repositorio |
+|---|---|
+| Config Server | https://github.com/Gabotw/bank-config-server |
+| Eureka Server | https://github.com/Gabotw/bank-eureka-server |
+| API Gateway | https://github.com/Gabotw/bank-api-gateway |
+| Auth | https://github.com/Gabotw/bank-auth-service |
+| Customer | https://github.com/Gabotw/bank-customer-service |
+| Account | https://github.com/Gabotw/bank-account-service |
+| Credit | https://github.com/Gabotw/bank-credit-service |
+| Debit Card | https://github.com/Gabotw/bank-debit-card-service |
+| Yanki | https://github.com/Gabotw/bank-yanki-service |
+
+## Arquitectura
+![Arquitectura](diagrams/arquitectura.png)
